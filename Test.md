@@ -1,1 +1,1 @@
-![StoryboardPDF](https://github.com/CMPUT301F21T13/FungalFunhouse/blob/main/Documentation/Media/CRC_cards.pdf)
+![](https://github.com/CMPUT301F21T13/FungalFunhouse/blob/main/Documentation/Media/Storyboard_Diagram.jpeg)
