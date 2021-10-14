@@ -1,2 +1,1 @@
-[[Documentation/Media/"CRC cards for Habit Tracker.pdf"|alt=crcCards]]
-[[Documentation/Media/CRC cards for Habit Tracker.pdf|alt=crcCards]]
+https://github.com/CMPUT301F21T13/FungalFunhouse/blob/0c23729e82d8fb24d45ef8f5da3aaf4bb44d161c/Documentation/Media/CRC%20cards%20for%20Habit%20Tracker.pdf
