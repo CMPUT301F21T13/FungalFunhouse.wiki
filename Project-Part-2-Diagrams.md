@@ -2,10 +2,10 @@
 ![](https://github.com/CMPUT301F21T13/FungalFunhouse/blob/main/Documentation/Media/InitialDiagram.png)
 
 ### CRC Diagram
-![](https://github.com/CMPUT301F21T13/FungalFunhouse/blob/main/Documentation/Media/CRC%20cards%20for%20Habit%20Tracker.jpeg)
+![](https://github.com/CMPUT301F21T13/FungalFunhouse/blob/main/Documentation/Media/CRC_cards.png)
 
 ### ER Diagram
-![](https://github.com/CMPUT301F21T13/FungalFunhouse/blob/main/Documentation/Media/ER%20Diagram%20for%20Habit%20tracker.jpeg)
+![](https://github.com/CMPUT301F21T13/FungalFunhouse/blob/main/Documentation/Media/ER_Diagram.png)
 
 ### Storyboard Diagram
-![](https://github.com/CMPUT301F21T13/FungalFunhouse/blob/main/Documentation/Media/Storyboard_Diagram.jpeg)
+![](https://github.com/CMPUT301F21T13/FungalFunhouse/blob/main/Documentation/Media/Storyboard_Diagram.png)
