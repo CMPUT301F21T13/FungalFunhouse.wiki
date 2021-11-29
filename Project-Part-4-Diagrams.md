@@ -4,4 +4,4 @@ Contains interaction flowchart, as well as visualization of certain elements for
 
 ## UML Diagram
 Contains UML class chart of all classes including OOP Classes, Fragments, Adapters, Activities, Interfaces and their interactions and inheritances. 
-[insert link here]  
+![](https://github.com/CMPUT301F21T13/FungalFunhouse/blob/main/Documentation/Media/App_UML/Habit_Tracker_UML_Final.png)  
